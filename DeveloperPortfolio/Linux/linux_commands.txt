@@ -1,0 +1,12 @@
+LINUX COMMAND NOTES
+
+pwd       - displays the present working directory
+ls -la    - lists files, including hidden files
+whoami    - displays the current user
+date      - displays the system date and time
+uname -a  - displays system and kernel information
+df -h     - displays disk usage in a readable format
+free -h   - displays memory information (Linux)
+uptime    - displays system uptime
+mkdir     - creates a directory
+rmdir     - removes an empty directory
